@@ -11,10 +11,21 @@ dependencies:
   flutter:
     sdk: flutter
   fluent_ui: ^4.13.0
-  bitsdojo_window: ^0.1.6
   cupertino_icons: ^1.0.8
   logger: ^2.6.2
   path_provider: ^2.1.5
+  file_picker: ^10.3.8
+  fl_chart: ^1.1.1
+  win_core:
+    path: ../libraries/win_core
+#    git:
+#      url: https://github.com/TanmayMudgal619/win-core.git
+#      ref: dev
+  ui_core:
+    path: ../libraries/ui_core
+#    git:
+#      url: https://github.com/TanmayMudgal619/ui-core.git
+#      ref: dev
 
 dev_dependencies:
   flutter_test:
